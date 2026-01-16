@@ -1,0 +1,3 @@
+Ulysses,James Joyce,Modernist
+The Metamorphosis,Franz Kafka,Modernist
+The Trial,Franz Kafka,Modernist

@@ -1,0 +1,4 @@
+Lolita,Vladimir Nabokov,Literary
+Madame Bovary,Gustave Flaubert,Literary
+The Sun Also Rises,Ernest Hemingway,Literary
+The Old Man and the Sea,Ernest Hemingway,Literary
